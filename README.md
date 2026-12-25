@@ -22,7 +22,7 @@ I turn ideas into practical, user-friendly tools that make everyday computer tas
 | [**Rufust**](https://github.com/NitroDiesel/rufust) | A native Linux and Windows tool for creating bootable USB drives and safely formatting removable media, inspired by Rufus and written in Rust. |
 | [**Disk Vanguard**](https://github.com/NitroDiesel/disk-vanguard) | Storage health, diagnostics, and benchmarking for HDDs, SSDs, NVMe, USB, and RAID on Windows and Linux, written in Rust. |
 | [**NixMount**](https://github.com/NitroDiesel/nixmount) | A Windows tool for opening Linux ext2/3/4, Btrfs, and LUKS volumes, written in Rust. |
-| [**OpenRustyGB**](https://github.com/NitroDiesel/OpenRustyGB) | An in-progress Rust reimplementation of OpenRGB for controlling RGB lighting. |
+| [**OpenRustyGB**](https://github.com/NitroDiesel/OpenRustyGB) | A Rust port of OpenRGB for controlling RGB lighting. **Under development and not yet usable as a Rust port.** |
 
 ## Built With
 
