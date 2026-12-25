@@ -19,7 +19,10 @@ I turn ideas into practical, user-friendly tools that make everyday computer tas
 | [**yt-dlp Desktop**](https://github.com/NitroDiesel/yt-dlp-desktop) | A focused, cross-platform desktop interface for yt-dlp, built with Tauri, Rust, React, and SQLite. |
 | [**yt-dlp TUI**](https://github.com/NitroDiesel/yt-dlp-tui) | The keyboard-driven terminal counterpart of yt-dlp Desktop, built with Rust and ratatui. |
 | [**Firebreak**](https://github.com/NitroDiesel/firebreak) | A Windows firewall that blocks every app until you allow it, based on simplewall by Henry++ and rewritten in Rust. |
-| [**Rufust**](https://github.com/NitroDiesel/rufust) | A native Linux tool for safely inspecting, formatting, and writing removable media. |
+| [**Rufust**](https://github.com/NitroDiesel/rufust) | A native Linux and Windows tool for creating bootable USB drives and safely formatting removable media, inspired by Rufus and written in Rust. |
+| [**Disk Vanguard**](https://github.com/NitroDiesel/disk-vanguard) | Storage health, diagnostics, and benchmarking for HDDs, SSDs, NVMe, USB, and RAID on Windows and Linux, written in Rust. |
+| [**NixMount**](https://github.com/NitroDiesel/nixmount) | A Windows tool for opening Linux ext2/3/4, Btrfs, and LUKS volumes, written in Rust. |
+| [**OpenRustyGB**](https://github.com/NitroDiesel/OpenRustyGB) | An in-progress Rust reimplementation of OpenRGB for controlling RGB lighting. |
 
 ## Built With
 
