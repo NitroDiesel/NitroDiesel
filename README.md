@@ -1,12 +1,29 @@
+<div align="center">
+
 # Hi, I'm NitroDiesel
 
-I'm a junior developer and vibe coder who turns ideas into practical, user-friendly tools that make everyday computer tasks easier, faster, and more intuitive.
+**Junior developer and vibe coder**
 
-Find me on [Kick](https://kick.com/nitrodiesel/), [YouTube](https://www.youtube.com/@NotCr1TiKaL), and [X](https://x.com/NitroDieseLTX).
+I turn ideas into practical, user-friendly tools that make everyday computer tasks easier, faster, and more intuitive.
+
+[![Kick](https://img.shields.io/badge/Kick-30363D?style=for-the-badge&logo=kick&logoColor=53FC18)](https://kick.com/nitrodiesel/)
+[![YouTube](https://img.shields.io/badge/YouTube-30363D?style=for-the-badge&logo=youtube&logoColor=FF0000)](https://www.youtube.com/@NotCr1TiKaL)
+[![X](https://img.shields.io/badge/X-30363D?style=for-the-badge&logo=x&logoColor=white)](https://x.com/NitroDieseLTX)
+
+</div>
 
 ## Open Source Projects
 
-- [**yt-dlp Desktop**](https://github.com/NitroDiesel/yt-dlp-desktop) — A focused, cross-platform desktop interface for yt-dlp, built with Tauri, Rust, React, and SQLite.
-- [**yt-dlp TUI**](https://github.com/NitroDiesel/yt-dlp-tui): A keyboard-driven terminal interface for yt-dlp, the terminal counterpart of yt-dlp Desktop, built with Rust and ratatui.
-- [**Firebreak**](https://github.com/NitroDiesel/firebreak): A Windows firewall that blocks every app until you allow it, based on simplewall by Henry++ and rewritten in Rust.
-- [**Rufust**](https://github.com/NitroDiesel/rufust) — A native Linux tool for safely inspecting, formatting, and writing removable media.
+| Project | What it does |
+| :-- | :-- |
+| [**yt-dlp Desktop**](https://github.com/NitroDiesel/yt-dlp-desktop) | A focused, cross-platform desktop interface for yt-dlp, built with Tauri, Rust, React, and SQLite. |
+| [**yt-dlp TUI**](https://github.com/NitroDiesel/yt-dlp-tui) | The keyboard-driven terminal counterpart of yt-dlp Desktop, built with Rust and ratatui. |
+| [**Firebreak**](https://github.com/NitroDiesel/firebreak) | A Windows firewall that blocks every app until you allow it, based on simplewall by Henry++ and rewritten in Rust. |
+| [**Rufust**](https://github.com/NitroDiesel/rufust) | A native Linux tool for safely inspecting, formatting, and writing removable media. |
+
+## Built With
+
+![Rust](https://img.shields.io/badge/Rust-30363D?style=flat-square&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-30363D?style=flat-square&logo=tauri&logoColor=24C8D8)
+![React](https://img.shields.io/badge/React-30363D?style=flat-square&logo=react&logoColor=61DAFB)
+![SQLite](https://img.shields.io/badge/SQLite-30363D?style=flat-square&logo=sqlite&logoColor=0F80CC)
